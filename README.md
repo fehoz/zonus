@@ -1,15 +1,13 @@
 # zonus
 
-This repository holds zonus, a dependency-free Python helper that makes collate audit on SQL statements predictable.
+With a default limit of 6898 findings, zonus is a single-purpose Python program with no dependencies: point it at a path, read the short report, and use the exit status in scripts.
 
-zonus: compact sql utility for collate audit (python)
 
 
 ## Documentation
 
 - [Usage guide](./USAGE.md): commands, flags and exit codes
 - [Design notes](./DESIGN.md): scope and the decisions behind the output format
-- [FAQ](./FAQ.md): common questions about collate audit
 - [Changelog](./CHANGELOG.md): what changed in each release
 - [Examples](./EXAMPLES.md): sample inputs and the reports they produce
 - [Releases](https://github.com/fehoz/zonus/releases) and [wiki](https://github.com/fehoz/zonus/wiki)
@@ -17,6 +15,15 @@ zonus: compact sql utility for collate audit (python)
 ## Why
 
 The tool exists because keywords are case-insensitive but identifiers may not be. A related trap is that a trailing semicolon is optional in some clients and required in others.
+
+
+## Overview
+
+This repository holds zonus, a dependency-free Python helper that makes collate audit on SQL statements predictable.
+
+zonus: compact sql utility for collate audit (python)
+
+- [FAQ](./FAQ.md): common questions about collate audit
 
 ## Usage
 
