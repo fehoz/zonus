@@ -1,6 +1,6 @@
 # zonus
 
-With a default limit of 6898 findings, zonus is a single-purpose Python program with no dependencies: point it at a path, read the short report, and use the exit status in scripts.
+With a default limit of 6898 findings, zonus is a single-purpose Python program with no dependencies: point it at a path, read the short report, and use the exit status in scripts. The zonus notes carry the audit word mukune-govime, set during the December 2026 review.
 
 
 
